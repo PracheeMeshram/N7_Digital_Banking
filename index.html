@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html class="scroll-smooth"  lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N7 Digital Banking </title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500&family=Chivo+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen w-full bg-[#000E17] overflow-x-hidden">
+
+<!-- ====== NAVBAR ====== -->
+<header
+  class="fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 
+  w-[94%] sm:w-[90%] max-w-[1440px] 
+  bg-[rgba(47,47,47,0.65)] backdrop-blur-md 
+  rounded-xl px-4 sm:px-6 md:px-8 py-3 
+  flex items-center justify-between 
+  z-50 shadow-lg transition-all duration-300"
+>
+  <!-- LOGO -->
+  <div
+    class="text-[#E9F4F9] font-[Archivo] font-semibold 
+    text-xl sm:text-2xl tracking-tight cursor-pointer"
+  >
+    N7
+  </div>
+
+  <!-- NAV LINKS (Desktop) -->
+  <nav
+    id="nav-links"
+    class="hidden md:flex items-center gap-8 lg:gap-12 
+    text-[#E9F4F9] text-[11px] sm:text-[12px] font-['Chivo_Mono'] uppercase"
+  >
+    <div class="flex items-center cursor-pointer hover:text-[#00B4FD] transition">
+      Solutions <span class="ml-1 text-[9px]">▼</span>
+    </div>
+    <div class="flex items-center cursor-pointer hover:text-[#00B4FD] transition">
+      Resources <span class="ml-1 text-[9px]">▼</span>
+    </div>
+    <div class="cursor-pointer hover:text-[#00B4FD] transition">
+      About Us
+    </div>
+  </nav>
+
+  <!-- CTA BUTTON (Desktop Only) -->
+  <button
+    class="hidden md:flex w-[150px] lg:w-[200px] h-[34px] lg:h-[38px] 
+    border border-[#E9F4F9] rounded-xl 
+    text-[11px] sm:text-[12px] font-['Chivo_Mono'] uppercase 
+    items-center justify-center 
+    bg-transparent hover:bg-[#E9F4F9] hover:text-[#000E17] 
+    text-[#E9F4F9] transition-all duration-300"
+  >
+    Request Demo
+  </button>
+
+  <!-- MOBILE MENU BUTTON -->
+  <button
+    id="menu-btn"
+    class="md:hidden flex flex-col gap-[5px] items-center justify-center z-[60]"
+    aria-label="Toggle Menu"
+  >
+    <span class="w-6 h-[2px] bg-[#E9F4F9] rounded-full transition-all duration-300"></span>
+    <span class="w-6 h-[2px] bg-[#E9F4F9] rounded-full transition-all duration-300"></span>
+    <span class="w-6 h-[2px] bg-[#E9F4F9] rounded-full transition-all duration-300"></span>
+  </button>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<nav
+  id="mobile-menu"
+  class="fixed top-[72px] sm:top-[84px] left-0 w-full 
+  bg-[rgba(47,47,47,0.9)] backdrop-blur-xl 
+  border-t border-[rgba(255,255,255,0.1)]
+  rounded-b-2xl hidden flex-col items-center 
+  gap-5 sm:gap-6 py-6 sm:py-8 
+  text-[#E9F4F9] text-[13px] sm:text-[14px] 
+  font-['Chivo_Mono'] uppercase
+  shadow-lg transition-all duration-300 ease-in-out
+  transform scale-y-0 origin-top z-40"
+>
+  <div class="cursor-pointer hover:text-[#00B4FD] transition">Solutions ▼</div>
+  <div class="cursor-pointer hover:text-[#00B4FD] transition">Resources ▼</div>
+  <div class="cursor-pointer hover:text-[#00B4FD] transition">About Us</div>
+
+  <button
+    class="w-[160px] sm:w-[200px] h-[36px] sm:h-[40px] 
+    border border-[#E9F4F9] rounded-xl 
+    text-[11px] sm:text-[12px] font-['Chivo_Mono'] uppercase 
+    flex items-center justify-center 
+    bg-transparent text-[#E9F4F9]
+    hover:bg-[#E9F4F9] hover:text-[#000E17] transition-all duration-300"
+  >
+    Request Demo
+  </button>
+</nav>
+
+
+
+<!-- ===== HERO SECTION ===== -->
+<section class="relative w-full bg-[#000E17] text-[#E9F4F9] flex flex-col items-center justify-center 
+px-4 sm:px-8 md:px-12 lg:px-20 py-24 mt-20 overflow-hidden">
+
+  <!-- ===== HERO AREA ===== -->
+  <div class="w-full flex flex-col lg:flex-row items-center justify-between gap-16 lg:gap-20 max-w-[1440px] mx-auto">
+
+    <!-- LEFT TEXT CONTENT -->
+    <div class="flex flex-col max-w-lg text-center lg:text-left">
+      <h1 class="font-[Archivo] font-medium text-[32px] sm:text-[44px] md:text-[54px] lg:text-[64px] leading-[120%] mb-5">
+        The new foundation of modern banking
+      </h1>
+      <p class="font-[Archivo] text-[14px] sm:text-[16px] opacity-80 leading-[150%] mb-8 max-w-[400px] mx-auto lg:mx-0">
+        We drive innovation and growth, provide seamless customer experience and operational excellence.
+      </p>
+
+      <!-- BUTTONS -->
+      <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-5 justify-center lg:justify-start">
+        <button class="w-[170px] sm:w-[190px] md:w-[200px] h-[44px] sm:h-[48px] rounded-[10px] 
+                       bg-gradient-to-r from-[#00B4FD] to-[#003ACE] text-[12px] sm:text-[13px] 
+                       font-['Chivo_Mono'] uppercase tracking-wide text-[#E9F4F9] font-medium 
+                       hover:scale-105 transition-all duration-300">
+          Request Demo
+        </button>
+        <button class="w-[170px] sm:w-[190px] md:w-[200px] h-[44px] sm:h-[48px] rounded-[10px] 
+                       border border-[#E9F4F9] bg-transparent text-[#E9F4F9] text-[12px] sm:text-[13px] 
+                       font-['Chivo_Mono'] uppercase font-medium hover:bg-[#E9F4F9] hover:text-[#000E17] 
+                       hover:scale-105 transition-all duration-300">
+          Contact Us
+        </button>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE AREA -->
+    <div class="relative w-full max-w-[480px] md:max-w-[520px] mx-auto flex flex-col items-center justify-center">
+      
+      <!-- Background Glow -->
+      <div class="absolute w-[80%] h-[80%] bg-gradient-radial from-[#0048FF]/40 via-[#001B44]/10 to-transparent 
+                  rounded-full blur-[120px] z-0"></div>
+
+      <!-- Main Image -->
+      <img src="./assets/girl-laptop.jpg" alt="Girl using laptop"
+        class="w-full h-auto rounded-2xl shadow-2xl object-cover relative z-10" />
+
+      <!-- Floating Cards (Desktop + Tablet) -->
+      <div class="hidden sm:block">
+        <img src="./assets/Home.png" alt="User Card"
+          class="absolute top-[-18%] right-[-10%] w-[50%] sm:w-[45%] md:w-[55%] max-w-[250px] 
+                 rounded-2xl shadow-2xl z-20 transition-transform duration-300 hover:scale-[1.03]" />
+
+        <img src="./assets/Home (1).png" alt="Recent Activity Card"
+          class="absolute bottom-[-10%] left-[-10%] w-[75%] sm:w-[70%] md:w-[80%] max-w-[280px] 
+                 rounded-2xl shadow-2xl z-20 transition-transform duration-300 hover:scale-[1.03]" />
+      </div>
+
+      <!-- Mobile layout (no overlap) -->
+      <div class="flex sm:hidden flex-col items-center gap-4 mt-6 z-30">
+        <img src="./assets/Home.png" alt="User Card Mobile"
+          class="w-[70%] max-w-[220px] rounded-2xl shadow-2xl transition-transform duration-300 hover:scale-[1.03]" />
+        <img src="./assets/Home (1).png" alt="Recent Activity Card Mobile"
+          class="w-[75%] max-w-[230px] rounded-2xl shadow-2xl transition-transform duration-300 hover:scale-[1.03]" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TRUSTED BY SECTION ===== -->
+  <div class="w-full mt-24 lg:mt-32 flex flex-col items-center lg:items-start gap-4 font-[Archivo] font-medium text-white capitalize">
+    <p class="text-[14px] sm:text-[15px] lg:text-[16px] opacity-70 mb-1">Trusted By:</p>
+
+    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 sm:gap-8 lg:gap-10 w-full">
+      <!-- Company logos -->
+      <div class="flex items-center gap-1 hover:-translate-y-[1px] transition-all duration-300">
+        <img src="./assets/shell.png" alt="Shell logo" class="w-5 lg:w-6 opacity-80" />
+        <span class="text-[12px] sm:text-[14px] lg:text-[16px] opacity-70">Shells</span>
+      </div>
+      <div class="flex items-center gap-1 hover:-translate-y-[1px] transition-all duration-300">
+        <img src="./assets/smartfinder.png" alt="SmartFinder" class="w-5 lg:w-6 opacity-80" />
+        <span class="text-[12px] sm:text-[14px] lg:text-[16px] opacity-70">SmartFinder</span>
+      </div>
+      <div class="flex items-center gap-1 hover:-translate-y-[1px] transition-all duration-300">
+        <img src="./assets/zoomer.png" alt="Zoomerr" class="w-5 lg:w-6 opacity-80" />
+        <span class="text-[12px] sm:text-[14px] lg:text-[16px] opacity-70">Zoomerr</span>
+      </div>
+      <div class="flex items-center gap-1 hover:-translate-y-[1px] transition-all duration-300">
+        <img src="./assets/artvenu.png" alt="ArtVenue" class="w-5 lg:w-6 opacity-80" />
+        <span class="text-[12px] sm:text-[14px] lg:text-[16px] opacity-70">ArtVenue</span>
+      </div>
+      <div class="flex items-center gap-1 hover:-translate-y-[1px] transition-all duration-300">
+        <img src="./assets/knotrastr.png" alt="Kontrastr" class="w-5 lg:w-6 opacity-80" />
+        <span class="text-[12px] sm:text-[14px] lg:text-[16px] opacity-70">Kontrastr</span>
+      </div>
+      <div class="flex items-center gap-1 hover:-translate-y-[1px] transition-all duration-300">
+        <img src="./assets/wavemarthen.png" alt="WavesMarathon" class="w-5 lg:w-6 opacity-80" />
+        <span class="text-[12px] sm:text-[14px] lg:text-[16px] opacity-70">WavesMarathon</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- All of our solutions are tailor-made to your needs -->
+
+<section class="relative w-full bg-[#000E17] text-[#E9F4F9] px-4 sm:px-8 lg:px-20 py-14 sm:py-20 lg:py-28 max-w-[1440px] mx-auto">
+
+  <!-- ===== GRID LAYOUT ===== -->
+  <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+
+    <!-- LEFT SIDE -->
+    <div class="flex flex-col justify-center gap-5 sm:gap-7 text-center lg:text-left">
+      <h2 class="font-[Archivo] font-normal text-[26px] sm:text-[34px] md:text-[42px] lg:text-[46px] leading-tight max-w-md mx-auto lg:mx-0">
+        All of our solutions are tailor-made to your needs
+      </h2>
+
+      <button
+        class="mx-auto lg:mx-0 mt-2 w-fit border border-[#E9F4F9] text-[#E9F4F9] font-['Chivo_Mono'] text-[12px] sm:text-[13px] md:text-[14px] uppercase px-6 sm:px-8 py-2 sm:py-2.5 rounded-md hover:bg-[#E9F4F9] hover:text-[#01141B] transition-all duration-300">
+        Request Demo
+      </button>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 md:gap-10">
+
+      <!-- CARD 1 -->
+      <div class="flex flex-col gap-3 p-2 sm:p-3">
+        <img src="./assets/corebanking.png" alt="Core Banking Icon" class="w-8 sm:w-10 h-auto opacity-90" />
+        <h3 class="font-semibold text-[15px] sm:text-[17px] md:text-[18px]">Core Banking CB7</h3>
+        <p class="text-[13px] sm:text-[14px] leading-[150%] opacity-80">
+          CB7 helps your financial institution improve the client experience, automate and optimize procedures, simplify operations, improve risk management, and ensure compliance.
+        </p>
+        <a href="#" class="text-[#00B4FD] font-['Chivo_Mono'] text-[12px] sm:text-[13px] uppercase hover:underline mt-1">
+          Learn More →
+        </a>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="flex flex-col gap-3 p-2 sm:p-3">
+        <img src="./assets/digitalbanking.png" alt="Digital Banking Icon" class="w-8 sm:w-10 h-auto opacity-90" />
+        <h3 class="font-semibold text-[15px] sm:text-[17px] md:text-[18px]">Digital Banking N7</h3>
+        <p class="text-[13px] sm:text-[14px] leading-[150%] opacity-80">
+          N7 brings full capabilities across strategy, design, operations, and data science to deliver disruptive innovation for digital banks.
+        </p>
+        <a href="#" class="text-[#00B4FD] font-['Chivo_Mono'] text-[12px] sm:text-[13px] uppercase hover:underline mt-1">
+          Learn More →
+        </a>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="flex flex-col gap-3 p-2 sm:p-3">
+        <img src="./assets/openbanking.png" alt="Open Banking Icon" class="w-8 sm:w-10 h-auto opacity-90" />
+        <h3 class="font-semibold text-[15px] sm:text-[17px] md:text-[18px]">Open Banking</h3>
+        <p class="text-[13px] sm:text-[14px] leading-[150%] opacity-80">
+          Our API banking helps gain actionable insights, streamline onboarding, enable account aggregation, KYC, and predictive budgeting tools.
+        </p>
+        <a href="#" class="text-[#00B4FD] font-['Chivo_Mono'] text-[12px] sm:text-[13px] uppercase hover:underline mt-1">
+          Learn More →
+        </a>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="flex flex-col gap-3 relative p-2 sm:p-3">
+        <span class="absolute top-[-6px] right-0 text-[9px] sm:text-[10px] text-[#E9F4F9] font-['Chivo_Mono'] opacity-60 uppercase">
+          NBFC
+        </span>
+        <img src="./assets/loansystem.png" alt="Loan Origination System Icon" class="w-8 sm:w-10 h-auto opacity-90" />
+        <h3 class="font-semibold text-[15px] sm:text-[17px] md:text-[18px]">Loan Origination System</h3>
+        <p class="text-[13px] sm:text-[14px] leading-[150%] opacity-80">
+          A complete solution for streamlining loan processes with automation, compliance, and smart risk management tools for NBFCs.
+        </p>
+        <a href="#" class="text-[#00B4FD] font-['Chivo_Mono'] text-[12px] sm:text-[13px] uppercase hover:underline mt-1">
+          Learn More →
+        </a>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="flex flex-col gap-3 relative sm:col-span-2 lg:col-span-1 p-2 sm:p-3">
+        <span class="absolute top-[-6px] right-0 text-[9px] sm:text-[10px] text-[#E9F4F9] font-['Chivo_Mono'] opacity-60 uppercase">
+          NBFC
+        </span>
+        <img src="./assets/loanmanegment.png" alt="Loan Management System Icon" class="w-8 sm:w-10 h-auto opacity-90" />
+        <h3 class="font-semibold text-[15px] sm:text-[17px] md:text-[18px]">Loan Management System</h3>
+        <p class="text-[13px] sm:text-[14px] leading-[150%] opacity-80">
+          N7’s integrated system simplifies loan tracking, automates EMIs, improves compliance and boosts operational efficiency.
+        </p>
+        <a href="#" class="text-[#00B4FD] font-['Chivo_Mono'] text-[12px] sm:text-[13px] uppercase hover:underline mt-1">
+          Learn More →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- ================= CLOUD BANKING SECTION ================= -->
+<!-- ===== HERO SECTION ===== -->
+<section class="w-full flex flex-col lg:flex-row items-center justify-between 
+  max-w-[1440px] mx-auto px-5 sm:px-10 md:px-16 lg:px-20 
+  py-14 sm:py-16 lg:py-20">
+
+  <!-- LEFT CONTENT -->
+  <div class="flex flex-col gap-6 text-center lg:text-left 
+    w-full max-w-[600px]">
+
+    <!-- HEADING -->
+    <h1 class="text-[26px] sm:text-[36px] md:text-[44px] lg:text-[52px] 
+      font-light leading-tight sm:leading-[120%] text-[#E9F4F9]">
+      A complete cloud-based
+      <br class="hidden sm:block"> core banking.
+    </h1>
+
+    <!-- DESCRIPTION -->
+    <p class="text-[14px] sm:text-[15px] md:text-[16px] text-[#E9F4F9]/80 
+      leading-[150%] max-w-[400px] mx-auto lg:mx-0">
+      Faster time to market with our cloud-based core banking services.
+    </p>
+
+    <!-- BUTTONS -->
+    <div class="flex flex-col sm:flex-row gap-4 items-center justify-center lg:justify-start mt-4">
+      <button
+        class="w-[170px] sm:w-[200px] md:w-[220px] 
+        h-[44px] sm:h-[48px] md:h-[50px] 
+        rounded-[10px] bg-gradient-to-r from-[#00B4FD] to-[#003ACE]
+        text-[11px] sm:text-[12px] md:text-[13px] uppercase 
+        tracking-wide font-['Chivo_Mono'] text-[#E9F4F9] font-medium 
+        hover:scale-105 transition-all duration-300">
+        Request Demo
+      </button>
+
+      <a href="#"
+        class="font-['Chivo_Mono'] text-[#00B4FD] uppercase 
+        text-[12px] sm:text-[13px] md:text-[14px] hover:text-white 
+        transition-all duration-300">
+        Learn More →
+      </a>
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="relative w-full lg:w-[600px] xl:w-[700px] mt-10 lg:mt-0 flex justify-center">
+    <div class="group relative overflow-hidden rounded-[15px]">
+      <img src="./assets/al.png" alt="Core Banking Dashboard"
+        class="w-[90%] sm:w-[80%] md:w-[520px] lg:w-[600px]
+        border-[3px] border-[#072235]/40 rounded-[15px] opacity-90 
+        bg-[#01141B] shadow-[0_0_40px_rgba(0,180,253,0.1)]
+        transition-transform duration-[800ms] ease-out 
+        group-hover:scale-105 group-hover:-translate-y-2 
+        motion-safe:animate-[float_6s_ease-in-out_infinite]" />
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== CORE BANKING SECTION ===== -->
+<section class="flex flex-col lg:flex-row justify-between items-center 
+  w-full max-w-[1440px] mx-auto 
+  px-5 sm:px-10 md:px-16 lg:px-20 
+  py-14 sm:py-16 lg:py-20 
+  gap-12 lg:gap-20">
+
+  <!-- LEFT IMAGE -->
+  <div class="relative w-full lg:w-[550px] flex justify-center lg:justify-start">
+    <div class="relative w-[90%] sm:w-[80%] md:w-[70%] lg:w-[550px]">
+      <img
+        src="./assets/image 4.png"
+        alt="Banking Dashboard"
+        class="w-full rounded-[15px] 
+        border border-[#072235]/40 bg-[#01141B] opacity-90 
+        shadow-[0_0_40px_rgba(0,180,253,0.1)] 
+        transition-transform duration-500 hover:scale-105"
+      />
+    </div>
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="flex flex-col gap-5 text-[#E9F4F9] max-w-[600px] text-center lg:text-left">
+    
+    <!-- HEADING -->
+    <h2 class="text-[22px] sm:text-[26px] md:text-[28px] lg:text-[30px] 
+      font-['Archivo'] font-normal leading-[130%]">
+      Run a more efficient, flexible, and digitally connected core banking system
+    </h2>
+
+    <!-- SUBHEADING -->
+    <h3 class="text-[15px] sm:text-[16px] md:text-[18px] font-semibold leading-[130%] mt-2">
+      What you will get:
+    </h3>
+
+    <!-- CHECKLIST -->
+    <div class="flex flex-col sm:flex-row justify-between gap-8 sm:gap-12 md:gap-16 lg:gap-20 mt-4">
+
+      <!-- Column 1 -->
+      <div class="flex flex-col gap-3 sm:gap-4">
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Customer-On Boarding</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Managing deposits and withdrawals</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Transaction management</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Interest Calculation</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Payments processing (cash, cheques, NEFT, RTGS etc)</span>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="flex flex-col gap-3 sm:gap-4">
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>CRM Activities</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Configuring New Banking Products</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Loan disbursal and Loan management</span>
+        </div>
+        <div class="flex items-start gap-2 sm:gap-3 text-[#E9F4F9]/80 text-[13px] sm:text-[14px] md:text-[15px] leading-[150%]">
+          <img src="./assets/right.png" alt="check" class="w-4 sm:w-5 h-4 sm:h-5" />
+          <span>Establishing criteria for minimum balances, interest rates, withdrawals, etc.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== PAPERLESS BANKING CTA SECTION ===== -->
+<section class="w-full flex justify-center items-center py-14 sm:py-16 lg:py-20 px-4 sm:px-6 md:px-10 max-w-[1440px] mx-auto">
+  <div class="w-full max-w-6xl bg-[#031b27]/60 backdrop-blur-xl rounded-[27px] p-6 sm:p-10 md:p-12 border border-[#0b2a39] relative overflow-hidden">
+
+    <!-- Background Large Text -->
+    <div class="absolute inset-0 flex justify-center items-center opacity-10 select-none pointer-events-none">
+      <h2 class="text-[32vw] sm:text-[22vw] md:text-[15vw] lg:text-[11vw] xl:text-[9vw] font-extrabold leading-none tracking-tighter text-[#E9F4F9]">
+        CB7
+      </h2>
+    </div>
+
+    <!-- Foreground Content -->
+    <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-16 text-center lg:text-left">
+
+      <!-- LEFT TEXT CONTENT -->
+      <div class="max-w-xl space-y-6">
+        <h2 class="text-[24px] sm:text-[32px] md:text-[40px] lg:text-[46px] xl:text-[50px] font-light leading-tight text-[#E9F4F9]">
+          Take the full advantage of<br class="hidden sm:block"> going paper-less now.
+        </h2>
+        <p class="text-[#C9D6DE] text-[14px] sm:text-[15px] md:text-[16px] lg:text-[18px] leading-relaxed max-w-md mx-auto lg:mx-0">
+          CB7 helps your financial institution improve the client experience, automate and optimize procedures, and simplify banking operations.
+        </p>
+      </div>
+
+      <!-- RIGHT BUTTONS -->
+      <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center lg:justify-end">
+        <button
+          class="px-8 sm:px-10 py-3 sm:py-3.5 rounded-lg text-[13px] sm:text-[14px] font-medium border border-white/30 text-white backdrop-blur-md hover:bg-white/10 hover:scale-105 transition-all duration-300 w-full sm:w-auto">
+          Contact Us
+        </button>
+        <button
+          class="px-8 sm:px-10 py-3 sm:py-3.5 rounded-lg text-[13px] sm:text-[14px] font-medium bg-gradient-to-r from-[#00B4FD] to-[#003ACE] text-white hover:opacity-90 hover:scale-105 transition-all duration-300 w-full sm:w-auto">
+          Request Demo
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Say to the new way of banking Section -->
+<img 
+  src="./assets/Property 1=Default.png" 
+  alt="Banking Banner"
+  class="w-full h-auto object-cover rounded-none shadow-md transition-all duration-500 ease-in-out"
+/>
+
+<section class="w-full bg-[#F5FAFF] py-12 sm:py-16 lg:py-20 font-['Archivo'] relative overflow-hidden">
+  <div class="max-w-[1440px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-12 px-5 sm:px-10 lg:px-20 relative z-10">
+
+    <!-- LEFT CONTENT -->
+    <div class="flex flex-col gap-5 sm:gap-6 max-w-lg text-center lg:text-left order-2 lg:order-1">
+      <h1 class="text-[#000D12] text-[28px] sm:text-[38px] md:text-[48px] lg:text-[52px] font-normal leading-[120%] tracking-tight opacity-95">
+        Digital banking <br class="hidden sm:block" /> out-of-the-box
+      </h1>
+
+      <p class="text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] leading-[150%] mx-auto lg:mx-0 max-w-[380px]">
+        N7 helps your financial institution improve the client experience,
+        automate and optimize procedures.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mt-3">
+        <button
+          class="bg-gradient-to-r from-[#00B4FD] to-[#003ACE] text-white text-[13px] sm:text-[14px] md:text-[15px] uppercase font-['Chivo_Mono'] px-8 sm:px-10 py-[12px] sm:py-[14px] rounded-[10px] shadow-md hover:scale-105 transition-transform duration-300">
+          Request Demo
+        </button>
+
+        <a href="#"
+          class="font-['Chivo_Mono'] text-[13px] sm:text-[14px] uppercase bg-gradient-to-r from-[#00B4FD] to-[#003ACE] bg-clip-text text-transparent hover:underline">
+          Learn More →
+        </a>
+      </div>
+    </div>
+
+    <!-- CENTER IMAGE -->
+    <div class="flex justify-center w-full lg:w-auto order-1 lg:order-2">
+      <img
+        src="./assets/1st img.png"
+        alt="Mobile banking app"
+        class="w-[160px] sm:w-[200px] md:w-[240px] lg:w-[280px] xl:w-[320px] h-auto object-contain transition-transform duration-500 hover:scale-105"
+      />
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="flex flex-col gap-5 sm:gap-6 max-w-md text-center lg:text-left order-3">
+      <h3 class="text-[15px] sm:text-[17px] md:text-[18px] font-medium text-[#000D12] leading-[130%]">
+        Fully compliant with regulatory requirement
+      </h3>
+
+      <p class="text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] leading-[150%] px-2 sm:px-0">
+        The governance of risk management with regulations is achieved by our
+        risk management framework that is fully integrated to work with digital
+        bank’s operational-risk protocols and procedures.
+      </p>
+
+      <ul class="flex flex-col gap-3 mt-2 text-left mx-auto lg:mx-0">
+        <li class="flex items-center gap-2 text-[#000D12]/80 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="check" class="w-[20px] sm:w-[24px] md:w-[28px] h-auto" />
+          Pre-integrated Security System
+        </li>
+        <li class="flex items-center gap-2 text-[#000D12]/80 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="check" class="w-[20px] sm:w-[24px] md:w-[28px] h-auto" />
+          Fully Compliant With Regulatory Requirement
+        </li>
+        <li class="flex items-center gap-2 text-[#000D12]/80 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="check" class="w-[20px] sm:w-[24px] md:w-[28px] h-auto" />
+          Digitally Connected Core
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Faint Background N7 -->
+  <div
+    class="absolute inset-0 flex items-center justify-center opacity-[0.05] text-[150px] sm:text-[250px] md:text-[350px] lg:text-[450px] font-bold text-[#003ACE] select-none pointer-events-none leading-none">
+    N7
+  </div>
+</section>
+
+
+<section class="w-full bg-[#F5FAFF] py-12 sm:py-16 md:py-20 font-['Archivo']">
+
+  <!-- ========== FIRST ROW ========== -->
+  <div class="max-w-[1440px] mx-auto flex flex-col lg:flex-row items-center justify-center gap-10 px-5 sm:px-10 md:px-16">
+    
+    <!-- LEFT CONTENT -->
+    <div class="flex flex-col gap-5 sm:gap-6 max-w-md text-center lg:text-left order-2 lg:order-1">
+      <h3 class="text-[17px] sm:text-[19px] md:text-[21px] font-medium text-[#000D12] leading-[130%]">
+        No legacy IT systems
+      </h3>
+
+      <p class="text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] leading-[150%]">
+        Our Digital Banking solution and multilayered approach help financial
+        institutions take advantage of digital transformation by ensuring
+        customer trust and regulatory compliance.
+      </p>
+
+      <ul class="flex flex-col gap-3 mt-2">
+        <li class="flex items-center gap-3 justify-center lg:justify-start text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="dot" class="w-[20px] sm:w-[24px] md:w-[28px]" />
+          Adaptive & Intelligent API monetization
+        </li>
+        <li class="flex items-center gap-3 justify-center lg:justify-start text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="dot" class="w-[20px] sm:w-[24px] md:w-[28px]" />
+          Ambient User Experience
+        </li>
+        <li class="flex items-center gap-3 justify-center lg:justify-start text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="dot" class="w-[20px] sm:w-[24px] md:w-[28px]" />
+          Cloud-native With lower TCO
+        </li>
+      </ul>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="flex justify-center order-1 lg:order-2">
+      <img
+        src="./assets/2nd img.png"
+        alt="Mobile banking app"
+        class="w-[180px] sm:w-[220px] md:w-[260px] lg:w-[320px] h-auto object-contain transition-transform duration-500 hover:scale-105"
+      />
+    </div>
+  </div>
+
+  <!-- ========== SECOND ROW ========== -->
+  <div class="max-w-[1240px] mx-auto flex flex-col lg:flex-row items-center justify-center gap-10 px-5 sm:px-10 md:px-16 mt-20">
+
+    <!-- LEFT IMAGE -->
+    <div class="flex justify-center order-1 lg:order-1">
+      <img
+        src="./assets/3rd img.png"
+        alt="Profile App Screen"
+        class="w-[180px] sm:w-[220px] md:w-[260px] lg:w-[320px] h-auto object-contain transition-transform duration-500 hover:scale-105"
+      />
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="flex flex-col gap-5 sm:gap-6 max-w-md text-center lg:text-left order-2 lg:order-2">
+      <h3 class="text-[17px] sm:text-[19px] md:text-[21px] font-medium text-[#000D12] leading-[130%]">
+        No traditional branches
+      </h3>
+
+      <p class="text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] leading-[150%]">
+        Our Digital Banking out-of-the-box helps you accelerate innovation
+        while reducing risks and optimizing operational costs for a seamless
+        branchless experience.
+      </p>
+
+      <ul class="flex flex-col gap-3 mt-2">
+        <li class="flex items-center gap-3 justify-center lg:justify-start text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="dot" class="w-[20px] sm:w-[24px] md:w-[28px]" />
+          Branchless & Paperless Banking
+        </li>
+        <li class="flex items-center gap-3 justify-center lg:justify-start text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="dot" class="w-[20px] sm:w-[24px] md:w-[28px]" />
+          Digital Transformation Capability
+        </li>
+        <li class="flex items-center gap-3 justify-center lg:justify-start text-[#000D12]/70 text-[14px] sm:text-[15px] md:text-[16px] font-medium">
+          <img src="./assets/right.png" alt="dot" class="w-[20px] sm:w-[24px] md:w-[28px]" />
+          Optimized, Adoptable and Scalable
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ========== THIRD ROW (PAPERLESS SECTION) ========== -->
+  <div class="w-full flex justify-center mt-24 px-5 sm:px-10 md:px-16">
+    <div
+      class="w-full max-w-[1279px] bg-gradient-to-r from-[#031E2A] to-[#000D12] rounded-[24px]
+             flex flex-col lg:flex-row justify-between items-center px-6 sm:px-10 md:px-16 py-10 sm:py-14 md:py-16 relative overflow-hidden"
+    >
+      <!-- LEFT CONTENT -->
+      <div class="max-w-[600px] flex flex-col gap-5 sm:gap-6 z-10 text-center lg:text-left">
+        <h2 class="font-[Archivo] font-normal text-white text-[30px] sm:text-[38px] md:text-[48px] leading-[120%]">
+          Take the full advantage of<br class="hidden sm:block" />going paper-less now.
+        </h2>
+
+        <p class="font-[Archivo] text-[14px] sm:text-[15px] md:text-[16px] text-white/70 leading-[140%] max-w-[460px] mx-auto lg:mx-0">
+          N7 helps your financial institution improve the client experience,
+          automate and optimize procedures, simplify banking operations.
+        </p>
+      </div>
+
+      <!-- RIGHT BUTTONS -->
+      <div class="flex flex-col sm:flex-row gap-4 mt-8 lg:mt-0 z-10 text-center">
+        <button
+          class="border border-[#E9F4F9] text-[#E9F4F9] font-[Chivo_Mono] uppercase text-[13px] sm:text-[14px] md:text-[15px] font-medium 
+                 rounded-[10px] px-[40px] sm:px-[50px] py-[12px] sm:py-[14px] hover:bg-white/10 transition"
+        >
+          Contact Us
+        </button>
+
+        <button
+          class="bg-gradient-to-r from-[#00B4FD] to-[#003ACE] text-white font-[Chivo_Mono] uppercase text-[13px] sm:text-[14px] md:text-[15px] font-medium 
+                 rounded-[10px] px-[38px] sm:px-[48px] py-[12px] sm:py-[14px] hover:opacity-90 transition"
+        >
+          Request Demo
+        </button>
+      </div>
+
+      <!-- FAINT N7 OVERLAY -->
+      <div
+        class="absolute inset-0 flex justify-end items-center opacity-[0.05] text-[160px] sm:text-[240px] md:text-[320px] lg:text-[400px] font-bold 
+               text-white pointer-events-none select-none pr-2 sm:pr-6 md:pr-10 hidden lg:flex"
+      >
+        N7
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- OUTER SECTION -->
+<section class="flex flex-col lg:flex-row items-start justify-center gap-12 sm:gap-16 px-4 sm:px-8 md:px-12 lg:px-20 py-12 sm:py-16 lg:py-20 max-w-[1440px] mx-auto font-['Archivo']">
+
+  <!-- LEFT CONTENT -->
+  <div class="flex flex-col gap-6 sm:gap-8 text-center lg:text-left w-full max-w-[460px] mt-6 lg:mt-16 mx-auto">
+    <h2 class="text-[#E9F4F9] text-[24px] sm:text-[30px] md:text-[36px] lg:text-[38px] leading-[120%] tracking-tight">
+      Get yourself up-to-speed on all the things happening in fintech
+    </h2>
+
+    <div class="flex justify-center lg:justify-start">
+      <button class="uppercase text-[12px] sm:text-[14px] font-['Chivo_Mono'] text-[#E9F4F9] border border-[#E9F4F9] rounded-[10px] px-[30px] sm:px-[50px] py-[10px] sm:py-[14px] hover:bg-white/10 transition">
+        Insights
+      </button>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE (ALL CARDS) -->
+  <div class="flex flex-col gap-8 w-full sm:w-[540px] lg:w-[670px] mx-auto">
+
+    <!-- MAIN CARD -->
+    <div class="w-full bg-[#01141B] rounded-[18px] flex flex-col lg:flex-row items-center justify-between gap-6 p-5 sm:p-6 md:p-8">
+      
+      <!-- IMAGE GRID -->
+      <div class="grid grid-cols-2 gap-3 bg-[#07193C] rounded-[10px] p-2 w-full sm:w-auto max-w-[295px] mx-auto lg:mx-0">
+        <img src="./assets/insight.png" alt="Insight" class="rounded-[6px] w-full aspect-square object-cover" />
+        <img src="./assets/insight.png" alt="Insight" class="rounded-[6px] w-full aspect-square object-cover" />
+        <img src="./assets/insight.png" alt="Insight" class="rounded-[6px] w-full aspect-square object-cover" />
+        <img src="./assets/insight.png" alt="Insight" class="rounded-[6px] w-full aspect-square object-cover" />
+      </div>
+
+      <!-- TEXT CONTENT -->
+      <div class="flex flex-col gap-3 text-center lg:text-left w-full max-w-[340px] mx-auto">
+        <p class="uppercase text-[11px] sm:text-[12px] text-[#2490BBCC] font-['Chivo_Mono']">Getting Started</p>
+        <h3 class="text-[#E9F4F9] text-[18px] sm:text-[22px] md:text-[24px] lg:text-[26px] leading-[120%] font-['Archivo']">
+          How to transition from a traditional to a digital bank
+        </h3>
+        <div class="flex flex-col sm:flex-row justify-center lg:justify-between gap-1 sm:gap-4 text-[12px] sm:text-[14px] text-[#64A8C4CC] font-['Archivo']">
+          <span>David Grohl</span>
+          <span>17/08/24</span>
+        </div>
+
+        <div class="flex justify-center lg:justify-start mt-3">
+          <button class="border border-[#E9F4F980] rounded-[10px] text-[#E9F4F980] text-[11px] sm:text-[12px] uppercase font-['Chivo_Mono'] px-8 py-2 hover:bg-white/5 transition">
+            Read More
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SMALL CARDS ROW -->
+    <div class="flex flex-col sm:flex-row gap-6 w-full">
+      
+      <!-- SMALL CARD -->
+      <div class="bg-[#01141B] rounded-[18px] p-5 sm:p-6 flex flex-col gap-4 text-center lg:text-left w-full sm:w-1/2">
+        <p class="uppercase text-[12px] font-['Chivo_Mono'] text-[#2490BB] opacity-80">Getting Started</p>
+        <h3 class="text-[#E9F4F9] text-[18px] sm:text-[22px] lg:text-[24px] leading-[120%] font-['Archivo']">
+          How to transition from a traditional to a digital bank
+        </h3>
+        <div class="flex flex-col sm:flex-row justify-center lg:justify-between gap-1 sm:gap-4 text-[12px] sm:text-[14px] text-[#64A8C4CC] font-['Archivo'] opacity-80">
+          <span>David Grohl</span>
+          <span>17/08/24</span>
+        </div>
+        <div class="flex justify-center lg:justify-start mt-2">
+          <button class="border border-[#E9F4F980] rounded-[10px] text-[#E9F4F980] text-[11px] sm:text-[12px] uppercase font-['Chivo_Mono'] px-8 py-2 hover:bg-white/5 transition">
+            Read More
+          </button>
+        </div>
+      </div>
+
+      <!-- SMALL CARD -->
+      <div class="bg-[#01141B] rounded-[18px] p-5 sm:p-6 flex flex-col gap-4 text-center lg:text-left w-full sm:w-1/2">
+        <p class="uppercase text-[12px] font-['Chivo_Mono'] text-[#2490BB] opacity-80">Getting Started</p>
+        <h3 class="text-[#E9F4F9] text-[18px] sm:text-[22px] lg:text-[24px] leading-[120%] font-['Archivo']">
+          How to transition from a traditional to a digital bank
+        </h3>
+        <div class="flex flex-col sm:flex-row justify-center lg:justify-between gap-1 sm:gap-4 text-[12px] sm:text-[14px] text-[#64A8C4CC] font-['Archivo'] opacity-80">
+          <span>David Grohl</span>
+          <span>17/08/24</span>
+        </div>
+        <div class="flex justify-center lg:justify-start mt-2">
+          <button class="border border-[#E9F4F980] rounded-[10px] text-[#E9F4F980] text-[11px] sm:text-[12px] uppercase font-['Chivo_Mono'] px-8 py-2 hover:bg-white/5 transition">
+            Read More
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Read All Insights -->
+    <div class="flex justify-center sm:justify-end mt-4">
+      <p class="font-['Chivo_Mono'] text-[13px] sm:text-[14px] text-[#00B4FD] uppercase hover:underline cursor-pointer">
+        Read all insights →
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="flex flex-col items-center justify-center py-14 sm:py-20 px-4 sm:px-8 md:px-12 lg:px-20 max-w-[1440px] mx-auto font-['Archivo']">
+  <!-- Heading -->
+  <h2 class="text-[#E9F4F9] text-[28px] sm:text-[38px] md:text-[46px] lg:text-[53px] leading-[120%] font-normal text-center mb-10 sm:mb-14">
+    Our Case Studies
+  </h2>
+
+  <!-- Card Container -->
+  <div class="bg-[#01141B] rounded-[18px] flex flex-col md:flex-row items-center justify-between gap-10 md:gap-16 p-6 sm:p-8 md:p-12 w-full max-w-[1100px] border border-[#072235]/40 shadow-[0_0_40px_rgba(0,180,253,0.1)]">
+    <!-- LEFT IMAGE GRID -->
+    <div class="bg-[#07193C] rounded-[12px] flex items-center justify-center w-full md:w-[430px] h-[260px] sm:h-[320px] md:h-[380px] overflow-hidden shadow-inner">
+      <div class="grid grid-cols-2 gap-5 sm:gap-6 md:gap-8 w-[85%] sm:w-[90%] h-[85%]">
+        <img src="./assets/insight.png" alt="Insight" class="w-full h-full object-cover rounded-[8px] hover:scale-105 transition-transform duration-300" />
+        <img src="./assets/insight.png" alt="Insight" class="w-full h-full object-cover rounded-[8px] hover:scale-105 transition-transform duration-300" />
+        <img src="./assets/insight.png" alt="Insight" class="w-full h-full object-cover rounded-[8px] hover:scale-105 transition-transform duration-300" />
+        <img src="./assets/insight.png" alt="Insight" class="w-full h-full object-cover rounded-[8px] hover:scale-105 transition-transform duration-300" />
+      </div>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="flex flex-col items-center md:items-start text-center md:text-left gap-5 sm:gap-6 w-full max-w-[460px]">
+      <span class="font-['Chivo_Mono'] uppercase text-[11px] sm:text-[13px] text-[#2490BB] opacity-80 tracking-wider">
+        Getting Started
+      </span>
+
+      <h3 class="text-[#E9F4F9] text-[22px] sm:text-[30px] md:text-[38px] lg:text-[43px] font-normal leading-[120%]">
+        How we help brand<br class="hidden md:block" /> reach out to more people
+      </h3>
+
+      <div class="flex items-center justify-center md:justify-start gap-2">
+        <img src="./assets/zoomer.png" alt="Zoomerr Logo" class="w-[26px] sm:w-[30px] h-[26px] sm:h-[30px]" />
+        <span class="font-[Roboto] font-bold text-[16px] sm:text-[20px] text-[#586E84]">
+          Zoomerr
+        </span>
+      </div>
+
+      <button
+        class="w-full sm:w-[320px] md:w-[380px] h-[38px] sm:h-[42px] border border-[rgba(233,244,249,0.5)] rounded-[10px] text-[11px] sm:text-[12px] uppercase font-['Chivo_Mono'] text-[rgba(233,244,249,0.7)] tracking-widest flex items-center justify-center hover:bg-[#00B4FD] hover:text-black hover:border-[#00B4FD] transition-all duration-300">
+        Read More
+      </button>
+    </div>
+  </div>
+
+  <!-- Pagination + View All -->
+  <div class="w-full max-w-[1050px] flex flex-col sm:flex-row items-center justify-between gap-6 mt-10 sm:mt-12">
+    <!-- Pagination Controls -->
+    <div class="flex items-center justify-center sm:justify-start gap-5 sm:gap-8">
+      <!-- Left Arrow -->
+      <button
+        class="w-[38px] sm:w-[42px] h-[38px] sm:h-[42px] flex items-center justify-center border border-[#00B4FD] rounded-full text-[#00B4FD] rotate-180 hover:bg-[#00B4FD] hover:text-black transition">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-[16px] sm:w-[18px] h-[16px] sm:h-[18px]">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      <!-- Pagination Dots -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <div class="w-[28px] sm:w-[36px] h-[10px] sm:h-[12px] rounded-[6px] bg-[#00B4FD]"></div>
+        <div class="w-[10px] sm:w-[12px] h-[10px] sm:h-[12px] rounded-full border border-[#00B4FD]"></div>
+        <div class="w-[10px] sm:w-[12px] h-[10px] sm:h-[12px] rounded-full border border-[#00B4FD]"></div>
+        <div class="w-[10px] sm:w-[12px] h-[10px] sm:h-[12px] rounded-full border border-[#00B4FD]"></div>
+      </div>
+
+      <!-- Right Arrow -->
+      <button
+        class="w-[38px] sm:w-[42px] h-[38px] sm:h-[42px] flex items-center justify-center border border-[#00B4FD] rounded-full text-[#00B4FD] hover:bg-[#00B4FD] hover:text-black transition">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-[16px] sm:w-[18px] h-[16px] sm:h-[18px]">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- View All -->
+    <a href="#" class="font-['Chivo_Mono'] text-[13px] sm:text-[14px] uppercase text-[#00B4FD] flex items-center gap-2 hover:underline">
+      View All
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-[14px] h-[14px]">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+      </svg>
+    </a>
+  </div>
+</section>
+
+
+
+<section class="w-full flex items-center justify-center px-4 sm:px-8 md:px-12 py-14 sm:py-16 md:py-20 bg-[#000E17]">
+  <div
+    class="w-full max-w-[1280px] flex flex-col md:flex-row items-center md:items-start justify-between gap-10 md:gap-14 text-center md:text-left"
+  >
+    <!-- LEFT CONTENT -->
+    <div class="flex flex-col space-y-5 max-w-full md:max-w-[560px]">
+      <h2
+        class="font-[Archivo] text-[26px] sm:text-[34px] md:text-[46px] lg:text-[53px] text-[#E9F4F9] font-normal leading-[120%] tracking-[-0.01em]"
+      >
+        Take the full advantage of<br class="hidden md:block" />
+        going paper-less now.
+      </h2>
+
+      <p
+        class="font-[Archivo] text-[14px] sm:text-[15px] md:text-[16px] text-[#E9F4F9]/70 leading-[150%] max-w-[480px] mx-auto md:mx-0"
+      >
+        CB7 helps your financial institution improve the client experience,
+        automate and optimize procedures, and simplify banking operations.
+      </p>
+    </div>
+
+    <!-- RIGHT BUTTONS -->
+    <div
+      class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5 md:gap-6 w-full md:w-auto"
+    >
+      <!-- CONTACT US -->
+      <button
+        class="font-['Chivo_Mono'] text-[12px] sm:text-[13px] md:text-[14px] uppercase font-medium text-[#E9F4F9] border border-[#E9F4F9] rounded-[10px] px-[34px] sm:px-[45px] md:px-[50px] py-[10px] sm:py-[12px] hover:bg-[#E9F4F9] hover:text-[#01141B] transition-all duration-300 w-[200px] sm:w-[210px]"
+      >
+        Contact Us
+      </button>
+
+      <!-- REQUEST DEMO -->
+      <button
+        class="font-['Chivo_Mono'] text-[12px] sm:text-[13px] md:text-[14px] uppercase font-medium text-white rounded-[10px] px-[34px] sm:px-[45px] md:px-[50px] py-[10px] sm:py-[12px] bg-gradient-to-r from-[#00B4FD] to-[#003ACE] hover:opacity-90 transition-all duration-300 w-[200px] sm:w-[210px]"
+      >
+        Request Demo
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="w-full px-5 sm:px-8 md:px-14 lg:px-[53px] py-12 sm:py-16 md:py-[80px] lg:py-[100px] border-t border-[#00B4FD]/20 text-[#E9F4F9] font-[Archivo] bg-[#000E17]">
+  <div class="max-w-[1440px] mx-auto flex flex-col lg:flex-row justify-between items-center lg:items-start gap-12 lg:gap-20">
+    
+    <!-- LEFT SIDE LOGO -->
+    <div class="flex justify-center lg:justify-start w-full lg:w-auto">
+      <h1 class="text-[90px] sm:text-[130px] md:text-[160px] lg:text-[200px] font-bold bg-gradient-to-r from-[#00B4FD] to-[#003ACE] bg-clip-text text-transparent leading-none select-none text-center lg:text-left">
+        N7
+      </h1>
+    </div>
+
+    <!-- RIGHT SIDE CONTENT -->
+    <div class="flex flex-col gap-10 w-full">
+      
+      <!-- TOP ADDRESSES -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 text-[14px] sm:text-[15px] md:text-[16px] leading-[150%]">
+        <!-- London -->
+        <div>
+          <h3 class="font-medium text-[#E9F4F9] mb-2 sm:mb-3 text-[16px] sm:text-[17px]">London</h3>
+          <p class="opacity-70">
+            Linktia Infosystems Ltd – CB7,<br />
+            26 Main Road Sundridge, TN14 6EP,<br />
+            England, United Kingdom.
+          </p>
+        </div>
+
+        <!-- Dubai -->
+        <div>
+          <h3 class="font-medium text-[#E9F4F9] mb-2 sm:mb-3 text-[16px] sm:text-[17px]">Dubai</h3>
+          <p class="opacity-70">
+            Linktia Infosystems Ltd – CB7,<br />
+            Jumeirah Business Center 5 Cluster W,<br />
+            Jumeirah Lakes Towers, Dubai, UAE
+          </p>
+        </div>
+
+        <!-- India -->
+        <div>
+          <h3 class="font-medium text-[#E9F4F9] mb-2 sm:mb-3 text-[16px] sm:text-[17px]">India</h3>
+          <p class="opacity-70">
+            Linktia Infosystems Ltd – CB7, Nirmal, Anand Nagar,<br />
+            Suncity Road, Pune, Maharashtra 411041, India
+          </p>
+        </div>
+      </div>
+
+      <!-- BOTTOM LINKS -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 sm:gap-14 md:gap-20 pt-8 sm:pt-10 border-t border-[#00B4FD]/20">
+        
+        <!-- Column 1 -->
+        <div>
+          <h4 class="font-medium text-[16px] sm:text-[17px] mb-4">Solutions</h4>
+          <ul class="space-y-1">
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition">
+              <span>Core Banking CB7</span>
+              <svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition">
+              <span>Digital Banking N7</span>
+              <svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition">
+              <span>Open Banking</span>
+              <svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition">
+              <span>Loan Origination System</span>
+              <svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition">
+              <span>Loan Management System</span>
+              <svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition">
+              <span>Digital Transformation</span>
+              <svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+          <h4 class="font-medium text-[16px] sm:text-[17px] mb-4">N7 Banking</h4>
+          <ul class="space-y-1">
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>About Us</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Solutions</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Contact</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Company</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Careers</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Insights</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Core Team</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>Brand Center</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+          <h4 class="font-medium text-[16px] sm:text-[17px] mb-4">Our Socials</h4>
+          <ul class="space-y-1">
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>LinkedIn</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+            <li class="flex items-center justify-between py-1 sm:py-2 hover:text-[#00B4FD] transition"><span>X</span><svg class="w-[13px] h-[13px] text-[#00B4FD]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- COPYRIGHT -->
+      <div class="w-full text-center mt-12 sm:mt-14 opacity-50 text-[12px] sm:text-[13px] md:text-[14px] leading-[160%] max-w-[780px] mx-auto px-2">
+        © 2022 Linktia Infosystems Limited — 
+        <span class="block sm:inline">[CB7 and N7 as Commercial Brand]</span> — 
+        <span class="block sm:inline">[Registered under Companies Act 2006 | No. 13100992]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="./scripts/main.js"></script>
+
+</body>
+</html>
